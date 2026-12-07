@@ -1,0 +1,125 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Products | ShopEase</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <a class="logo" href="index.html">Shop<span>Ease</span></a>
+
+        <button class="menu"
+            onclick="document.querySelector('nav').classList.toggle('open')">
+            ☰
+        </button>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="categories.html">Categories</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <div class="headlinks">
+            <a href="login.html">Login</a>
+            <a class="cartlink" href="cart.html">
+                Cart (<span id="count">0</span>)
+            </a>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="page">
+            <small>OUR COLLECTION</small>
+            <h1>All Products</h1>
+            <p>
+                Explore 32 picks across fashion, electronics,
+                home & living and footwear. Search, filter and
+                find your favourites.
+            </p>
+        </section>
+
+        <section class="section">
+
+            <div class="toolbar">
+
+                <input
+                    id="search"
+                    type="text"
+                    placeholder="Search products..."
+                >
+
+                <select id="category">
+                    <option value="All">All Categories</option>
+                    <option value="Fashion">Fashion</option>
+                    <option value="Electronics">Electronics</option>
+                    <option value="Home_Living">Home & Living</option>
+                    <option value="Footwear">Footwear</option>
+                </select>
+
+                <select id="sort">
+                    <option value="default">Featured</option>
+                    <option value="low">Price: Low to High</option>
+                    <option value="high">Price: High to Low</option>
+                </select>
+
+            </div>
+
+            <!-- Products will load here from script.js -->
+            <div id="products" class="products"></div>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <div>
+            <a class="logo" href="index.html">
+                Shop<span>Ease</span>
+            </a>
+            <p>Fresh finds. Everyday style. Easy shopping.</p>
+        </div>
+
+        <div>
+            <b>Explore</b>
+            <a href="products.html">Products</a>
+            <a href="categories.html">Categories</a>
+            <a href="about.html">About</a>
+            <a href="services.html">Services</a>
+        </div>
+
+        <div>
+            <b>Support</b>
+            <a href="contact.html">Contact</a>
+            <a href="faq.html">FAQ</a>
+            <a href="returns.html">Returns</a>
+            <a href="orders.html">Orders</a>
+        </div>
+
+        <div>
+            <b>Legal</b>
+            <a href="privacy.html">Privacy</a>
+            <a href="terms.html">Terms</a>
+            <a href="account.html">Account</a>
+            <a href="wishlist.html">Wishlist</a>
+        </div>
+
+        <p class="copyright">
+            © 2026 ShopEase · Frontend demo project
+        </p>
+
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
